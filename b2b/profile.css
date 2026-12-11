@@ -64,74 +64,33 @@
 @media(max-width:360px){.profile-page .profile-hero h1{font-size:60px}.profile-actions{gap:12px}.profile-steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+/* A real UI screenshot from the author's WorkKit work. */
+.case-real-image{margin:24px 0 0;padding:0;max-width:100%;border:1px solid #d5d9d1;border-radius:10px;overflow:hidden;background:#fff}
+.case-real-image img{display:block;width:100%;height:auto;object-fit:contain}
+.profile-case-meta{color:#4b5548}
+@media(min-width:1051px){.profile-page .profile-hero h1{width:100%;max-width:none;font-size:clamp(72px,10vw,148px)}}
+@media(max-width:650px){.case-real-image{margin-top:16px}.profile-page .profile-eyebrow{margin-top:30px}.profile-page .profile-intro{padding:24px 0 26px}.profile-page .profile-lead{font-size:23px}}
 
-/* Commercial first-stage offer. This example does not claim a completed client project. */
-.profile-cta-note{font-size:12px!important;line-height:1.75;color:#596057;margin-top:18px!important;max-width:440px}
-.profile-cta-note a{text-decoration:underline;text-underline-offset:3px}
-.profile-offer{padding-block:95px 5px}
-.profile-offer .section-heading{margin-bottom:34px}
-.profile-offer-card{border:1px solid #cbd0c2;background:#e9ede3;padding:34px 40px}
-.profile-offer-label{font-size:11px;color:#485947;letter-spacing:.025em}
-.profile-offer-description h3{font-size:clamp(25px,3vw,34px);line-height:1.2;margin-top:15px}
-.profile-offer-description p{font-size:15px;color:#495347;line-height:1.75;margin-top:16px;max-width:880px}
-.profile-offer-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:36px}
-.profile-offer-flow>div{border-top:1px solid #aeb9a6;padding-top:16px;min-width:0}
-.profile-offer-flow span{font-size:12px;color:#636e5e}
-.profile-offer-flow strong{display:block;font-size:17px;font-weight:500;line-height:1.35;margin-top:13px}
-.profile-offer-flow p{font-size:13px;color:#566051;line-height:1.7;margin-top:9px}
-.profile-offer-bottom{display:grid;grid-template-columns:1fr 1fr;gap:23px 42px;align-items:start;border-top:1px solid #c4cbbd;margin-top:35px;padding-top:27px}
-.profile-offer-bottom p{font-size:13px;line-height:1.75;color:#485448}
-.profile-offer-bottom strong{font-weight:500;color:#293528}
-.profile-offer-bottom .button{grid-column:1;justify-self:start;margin-top:2px}
-@media(max-width:650px){.profile-offer{padding-block:62px 0}.profile-offer-card{padding:24px 20px}.profile-offer-flow{grid-template-columns:1fr;gap:19px;margin-top:24px}.profile-offer-flow strong{margin-top:8px}.profile-offer-bottom{grid-template-columns:1fr;gap:17px;margin-top:25px;padding-top:20px}.profile-offer-bottom .button{grid-column:1}.profile-cta-note{font-size:12px!important}}
-
-/* Media-driven layout: original synthetic illustrations, no third-party content. */
-.profile-page .profile-hero{position:relative}
-.profile-hero-media{margin:28px 0 35px;background:#0c1820;border-radius:12px;overflow:hidden;border:1px solid #26424a;box-shadow:0 12px 35px rgba(17,34,32,.10)}
-.profile-hero-media picture,.profile-hero-media img{display:block;width:100%}
-.profile-hero-media img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
-.profile-hero-media figcaption{font-size:11px;line-height:1.55;padding:10px 14px;color:#c7d9d4;background:#172832}
-.profile-demo{padding-block:65px 80px}
-.profile-demo .section-heading{margin-bottom:35px}
-.profile-demo-figure{margin:0}
-.profile-demo-video-frame{background:#0b1821;padding:13px;border-radius:14px;border:1px solid #314954}
-.profile-demo-video-frame video{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:#0b1821;border-radius:6px}
-.profile-demo-figure figcaption{font-size:12px;color:#686e64;line-height:1.65;margin-top:12px}
-.profile-case-visual{margin:26px 0 0;padding:0;overflow:hidden;border-radius:9px;background:#111f26;border:1px solid #bbc9c1}
-.profile-case-visual img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover}
-.profile-case-visual figcaption{padding:10px 14px;font-size:12px;line-height:1.55;color:#d4e4dd;background:#172832}
+/* One actual WorkKit interface instead of synthetic marketing renderings. */
+.hero-real-image{margin:23px 0 25px;border:1px solid #d6d9d2;background:#fff;box-shadow:0 12px 30px rgba(20,30,30,.09);border-radius:8px;overflow:hidden}
+.hero-real-image img{display:block;width:100%;height:auto;object-fit:contain}
 @media(min-width:1051px){
- .profile-page .profile-hero h1{width:47%;max-width:47%;font-size:clamp(73px,8.3vw,115px)}
- .profile-page .profile-hero-media{position:absolute;top:100px;right:0;width:50.5%;margin:0}
- .profile-page .profile-hero-media img{width:100%;height:280px;aspect-ratio:auto;object-fit:cover}
- .profile-page .profile-hero-media figcaption{font-size:10px;line-height:1.4;padding:9px 12px}
+ .profile-page .profile-hero h1{max-width:49%;width:49%;font-size:clamp(70px,8vw,118px)}
+ .profile-hero{position:relative}
+ .hero-real-image{position:absolute;top:125px;right:0;width:49%;margin:0}
+ .hero-real-image img{aspect-ratio:1116/739;object-fit:cover}
 }
 @media(max-width:1050px){
- .profile-page .profile-hero-media{position:relative;top:auto;right:auto;width:100%;margin:25px 0 30px}
+ .hero-real-image{width:100%;max-width:100%;margin:24px 0 26px}
  .profile-page .profile-hero h1{max-width:none;width:100%}
- .profile-demo{padding-block:45px 60px}
 }
-@media(max-width:650px){
- .profile-hero-media img{width:100%;height:auto;aspect-ratio:16/10}
- .profile-hero-media figcaption{font-size:10px}
- .profile-demo-video-frame{padding:6px;border-radius:9px}
- .profile-demo-figure figcaption{font-size:11px}
- .profile-case-visual{margin-top:17px}
- .profile-case-visual img{max-height:330px}
- .profile-case-visual figcaption{font-size:10px}
-}
-@media(prefers-reduced-motion:reduce){
- .profile-hero-media img{animation:none}
-}
+@media(max-width:650px){.hero-real-image{margin:17px 0 20px}}
 
-/* Compact mobile introduction to expose visual media without sacrificing the CTA. */
-@media(max-width:650px){
- .profile-page .profile-eyebrow{margin-top:30px}
- .profile-page .profile-hero h1{margin-top:11px}
- .profile-page .profile-intro{padding:24px 0 23px;gap:12px}
- .profile-page .profile-lead{font-size:21px;line-height:1.42}
- .profile-page .profile-intro-aside>p{font-size:13px;line-height:1.63}
- .profile-page .profile-actions{margin-top:14px}
- .profile-page .profile-cta-note{margin-top:11px!important}
- .profile-page .profile-hero-media{margin:14px 0 24px}
+/* No overlapping copy behind actual app screenshot on desktop. */
+@media(min-width:1051px){
+ .profile-page .profile-intro-aside{padding-top:64px}
+ .profile-page .profile-actions{margin-top:0}
+}
+@media(max-width:1050px){
+ .profile-page .profile-intro-aside{padding-top:0}
 }
