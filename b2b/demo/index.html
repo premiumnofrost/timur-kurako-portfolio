@@ -1,88 +1,275 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111b1c">
-  <meta name="description" content="Рабочий пример инструмента проверки CSV: загрузка данных, поиск ошибок, экспорт результата. Тимур Курако.">
-  <title>Проверка CSV · Рабочий пример · Тимур Курако</title>
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="demo.css"><script defer src="demo.js"></script>
-</head>
-<body>
-  <a class="skip" href="#app">К инструменту</a>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#111b1c" name="theme-color"/>
+  <meta content="Рабочий пример инструмента проверки CSV: загрузка данных, поиск ошибок, экспорт результата. Тимур Курако." name="description"/>
+  <title>
+   Проверка CSV · Рабочий пример · Тимур Курако
+  </title>
+  <link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="demo.css" rel="stylesheet"/>
+  <script defer="" src="demo.js">
+  </script>
+  <meta content="noindex,nofollow,noarchive" name="robots"/>
+ </head>
+ <body>
+  <a class="skip" href="#app">
+   К инструменту
+  </a>
   <header class="top">
-    <a class="back" href="../"><span aria-hidden="true">←</span> Тимур Курако</a>
-    <span class="top-meta">DEMO / 01</span>
-    <a class="top-contact" href="mailto:premiumnofrost@yandex.ru?subject=Задача%20на%20автоматизацию">Обсудить задачу <span aria-hidden="true">↗</span></a>
+   <a class="back" href="../">
+    <span aria-hidden="true">
+     ←
+    </span>
+    Тимур Курако
+   </a>
+   <span class="top-meta">
+    DEMO / 01
+   </span>
+   <a class="top-contact" href="mailto:premiumnofrost@yandex.ru?subject=Задача%20на%20автоматизацию">
+    Обсудить задачу
+    <span aria-hidden="true">
+     ↗
+    </span>
+   </a>
   </header>
   <main>
-    <section class="intro">
-      <div class="eyebrow"><span class="dot"></span> РАБОТАЮЩИЙ ПРИМЕР</div>
-      <h1>Проверка данных<br>без ручной сверки<span class="accent">.</span></h1>
-      <p>Загрузите CSV или попробуйте готовый набор. Инструмент проверит записи, покажет ошибки и соберёт два файла: чистые данные и журнал ошибок.</p>
-      <div class="privacy"><span class="shield" aria-hidden="true">◆</span> Обработка происходит в браузере. Файл никуда не отправляется.</div>
-    </section>
-    <section class="tool" id="app" aria-label="Инструмент проверки данных">
-      <div class="tool-header">
-        <div><span class="statusdot"></span><strong>CSV CHECKER</strong><span class="tool-caption">/ v1.0</span></div>
-        <span class="state">Готов к работе</span>
+   <section class="intro">
+    <div class="eyebrow">
+     <span class="dot">
+     </span>
+     РАБОТАЮЩИЙ ПРИМЕР
+    </div>
+    <h1>
+     Проверка данных
+     <br/>
+     без ручной сверки
+     <span class="accent">
+      .
+     </span>
+    </h1>
+    <p>
+     Загрузите CSV или попробуйте готовый набор. Инструмент проверит записи, покажет ошибки и соберёт два файла: чистые данные и журнал ошибок.
+    </p>
+    <div class="privacy">
+     <span aria-hidden="true" class="shield">
+      ◆
+     </span>
+     Обработка происходит в браузере. Файл никуда не отправляется.
+    </div>
+   </section>
+   <section aria-label="Инструмент проверки данных" class="tool" id="app">
+    <div class="tool-header">
+     <div>
+      <span class="statusdot">
+      </span>
+      <strong>
+       CSV CHECKER
+      </strong>
+      <span class="tool-caption">
+       / v1.0
+      </span>
+     </div>
+     <span class="state">
+      Готов к работе
+     </span>
+    </div>
+    <div class="tool-body">
+     <div class="input-head">
+      <div>
+       <h2>
+        Исходные данные
+       </h2>
+       <p>
+        Колонки:
+        <code>
+         order_id
+        </code>
+        ,
+        <code>
+         client
+        </code>
+        ,
+        <code>
+         amount
+        </code>
+        ,
+        <code>
+         date
+        </code>
+       </p>
       </div>
-      <div class="tool-body">
-        <div class="input-head">
-          <div>
-            <h2>Исходные данные</h2>
-            <p>Колонки: <code>order_id</code>, <code>client</code>, <code>amount</code>, <code>date</code></p>
-          </div>
-          <div class="actions">
-            <label class="upload" for="upload">Загрузить .csv</label>
-            <input id="upload" type="file" accept=".csv,text/csv,text/plain" aria-label="Выбрать CSV-файл">
-            <button type="button" class="reset" id="sample">Вернуть пример</button>
-          </div>
-        </div>
-        <label class="sr" for="source">CSV-данные</label>
-        <textarea id="source" spellcheck="false" rows="9" aria-describedby="hint" placeholder="Вставьте CSV-таблицу с заголовками"></textarea>
-        <div class="toolbar">
-          <p id="hint">Разделитель определяется автоматически: <code>;</code> или <code>,</code>. Первая строка должна содержать названия столбцов.</p>
-          <button type="button" id="run" class="main-button">Проверить данные <span aria-hidden="true">↗</span></button>
-        </div>
+      <div class="actions">
+       <label class="upload" for="upload">
+        Загрузить .csv
+       </label>
+       <input accept=".csv,text/csv,text/plain" aria-label="Выбрать CSV-файл" id="upload" type="file"/>
+       <button class="reset" id="sample" type="button">
+        Вернуть пример
+       </button>
       </div>
-      <div class="results" id="results" aria-labelledby="results-heading">
-        <div class="result-head">
-          <div><div class="sectionlabel">РЕЗУЛЬТАТ ПРОВЕРКИ</div><h2 id="results-heading">Что получилось</h2></div>
-          <div id="run-status" role="status" aria-live="polite">Загрузите или вставьте данные</div>
-        </div>
-        <div class="stats">
-          <div class="stat"><strong id="total">0</strong><span>Проверено</span></div>
-          <div class="stat good"><strong id="valid">0</strong><span>Без ошибок</span></div>
-          <div class="stat bad"><strong id="invalid">0</strong><span>С ошибками</span></div>
-        </div>
-        <div class="result-grid">
-          <div>
-            <div class="list-head"><h3>Первые записи</h3><span>Максимум 12 строк</span></div>
-            <div class="table-wrap">
-              <table>
-                <thead><tr><th>Строка</th><th>ID</th><th>Клиент</th><th>Сумма</th><th>Статус</th></tr></thead>
-                <tbody id="preview"><tr><td colspan="5">Нет данных</td></tr></tbody>
-              </table>
-            </div>
-          </div>
-          <div class="issues-wrap">
-            <div class="list-head"><h3>Найденные ошибки</h3><span id="issue-label">0</span></div>
-            <ol id="issues" aria-live="polite"><li>Ошибок нет</li></ol>
-          </div>
-        </div>
-        <div class="download-row">
-          <button type="button" id="download-valid" disabled>Скачать чистый CSV</button>
-          <button type="button" id="download-errors" disabled>Скачать журнал ошибок</button>
-        </div>
+     </div>
+     <label class="sr" for="source">
+      CSV-данные
+     </label>
+     <textarea aria-describedby="hint" id="source" placeholder="Вставьте CSV-таблицу с заголовками" rows="9" spellcheck="false"></textarea>
+     <div class="toolbar">
+      <p id="hint">
+       Разделитель определяется автоматически:
+       <code>
+        ;
+       </code>
+       или
+       <code>
+        ,
+       </code>
+       . Первая строка должна содержать названия столбцов.
+      </p>
+      <button class="main-button" id="run" type="button">
+       Проверить данные
+       <span aria-hidden="true">
+        ↗
+       </span>
+      </button>
+     </div>
+    </div>
+    <div aria-labelledby="results-heading" class="results" id="results">
+     <div class="result-head">
+      <div>
+       <div class="sectionlabel">
+        РЕЗУЛЬТАТ ПРОВЕРКИ
+       </div>
+       <h2 id="results-heading">
+        Что получилось
+       </h2>
       </div>
-    </section>
-    <section class="footnote">
-      <div><h2>Нужен такой инструмент<br>для ваших данных?</h2></div>
-      <div><p>Этот пример проверяет один конкретный формат. В реальном проекте можно подключить другие источники, правила и автоматическую обработку, но сначала нужно посмотреть ваши данные.</p>
-      <a class="contact" href="mailto:premiumnofrost@yandex.ru?subject=Автоматизация%20данных%20—%20обсудить%20задачу">Обсудить задачу <span aria-hidden="true">↗</span></a></div>
-    </section>
+      <div aria-live="polite" id="run-status" role="status">
+       Загрузите или вставьте данные
+      </div>
+     </div>
+     <div class="stats">
+      <div class="stat">
+       <strong id="total">
+        0
+       </strong>
+       <span>
+        Проверено
+       </span>
+      </div>
+      <div class="stat good">
+       <strong id="valid">
+        0
+       </strong>
+       <span>
+        Без ошибок
+       </span>
+      </div>
+      <div class="stat bad">
+       <strong id="invalid">
+        0
+       </strong>
+       <span>
+        С ошибками
+       </span>
+      </div>
+     </div>
+     <div class="result-grid">
+      <div>
+       <div class="list-head">
+        <h3>
+         Первые записи
+        </h3>
+        <span>
+         Максимум 12 строк
+        </span>
+       </div>
+       <div class="table-wrap">
+        <table>
+         <thead>
+          <tr>
+           <th>
+            Строка
+           </th>
+           <th>
+            ID
+           </th>
+           <th>
+            Клиент
+           </th>
+           <th>
+            Сумма
+           </th>
+           <th>
+            Статус
+           </th>
+          </tr>
+         </thead>
+         <tbody id="preview">
+          <tr>
+           <td colspan="5">
+            Нет данных
+           </td>
+          </tr>
+         </tbody>
+        </table>
+       </div>
+      </div>
+      <div class="issues-wrap">
+       <div class="list-head">
+        <h3>
+         Найденные ошибки
+        </h3>
+        <span id="issue-label">
+         0
+        </span>
+       </div>
+       <ol aria-live="polite" id="issues">
+        <li>
+         Ошибок нет
+        </li>
+       </ol>
+      </div>
+     </div>
+     <div class="download-row">
+      <button disabled="" id="download-valid" type="button">
+       Скачать чистый CSV
+      </button>
+      <button disabled="" id="download-errors" type="button">
+       Скачать журнал ошибок
+      </button>
+     </div>
+    </div>
+   </section>
+   <section class="footnote">
+    <div>
+     <h2>
+      Нужен такой инструмент
+      <br/>
+      для ваших данных?
+     </h2>
+    </div>
+    <div>
+     <p>
+      Этот пример проверяет один конкретный формат. В реальном проекте можно подключить другие источники, правила и автоматическую обработку, но сначала нужно посмотреть ваши данные.
+     </p>
+     <a class="contact" href="mailto:premiumnofrost@yandex.ru?subject=Автоматизация%20данных%20—%20обсудить%20задачу">
+      Обсудить задачу
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+    </div>
+   </section>
   </main>
-  <footer><span>Тимур Курако · Разработка и автоматизация</span><a href="../">Вернуться к портфолио</a></footer>
-</body>
+  <footer>
+   <span>
+    Тимур Курако · Разработка и автоматизация
+   </span>
+   <a href="../">
+    Вернуться к портфолио
+   </a>
+  </footer>
+ </body>
 </html>
